@@ -1,0 +1,17 @@
+[project]
+name = "sppy"
+version = "0.1.0"
+description = "Sacred Patterns Python is a library for exploring the mathematics of classic visual design"
+authors = [
+    {name = "avs.mydev@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "pygame (>=2.6.1,<3.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
